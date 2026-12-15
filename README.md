@@ -75,3 +75,4 @@ Reinstall the 2026.1 installer, restore your backed-up `mic_profiles.json`, and 
 Tallinn is a sample library published by Orchestral Tools. Kontakt is a trademark of Native Instruments. Windows is a trademark of Microsoft Corporation. Sample content, patch formats, and engine versions are subject to change between releases.
 
 <!-- m:0b1d0ba3c8 -->
+
